@@ -1,0 +1,5 @@
+[programs.devnet]
+grassroots_dao = "REPLACE_WITH_DEPLOYED_PROGRAM_ID"
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
