@@ -1,5 +1,5 @@
 [programs.devnet]
-grassroots_dao = "REPLACE_WITH_DEPLOYED_PROGRAM_ID"
+    grassroots_dao = "9vPZgViZF72PjzJkdQMMdxUKTkpzziszwnhy4eiMuxw"
 [provider]
-cluster = "devnet"
-wallet = "~/.config/solana/id.json"
+    cluster = "devnet"
+    wallet = "/home/kor12/.config/solana/id.json"
